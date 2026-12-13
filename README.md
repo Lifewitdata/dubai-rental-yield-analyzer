@@ -8,6 +8,8 @@ Built for a Dacha-style brokerage conversation — an investor asks, "ready unit
 for cash flow, or off-plan for appreciation?" and the agent answers from
 registered-market evidence instead of rough estimates.
 
+https://dubai-rental-yield-analyzer-chivferpeo3p5lpm7ypxaa.streamlit.app/
+
 ## Headline findings (data through 2026-12-04)
 
 - **Jumeirah Village Circle leads the core set at 6.23% gross yield**, ahead of
