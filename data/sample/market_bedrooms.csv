@@ -1,0 +1,7 @@
+entity,code,label,slug,n,quality,price_median,psf_median,sqft_median,rent_median,n_rents,yield_pct,url
+Dubai,Studio,Studios,studio,40252,ok,686649.0,1743.42,393.53,40000.0,105059,7.14,
+Dubai,1 B/R,1-bedroom apartments,1-bedroom,53349,ok,1237000.0,1634.58,774.03,58800.0,218226,5.6,
+Dubai,2 B/R,2-bedroom apartments,2-bedroom,30204,ok,2169531.0,1738.23,1243.77,77887.52,176268,3.89,
+Dubai,3 B/R,3-bedroom apartments,3-bedroom,11006,ok,3490000.0,1907.72,1833.96,135000.0,61816,4.09,
+Dubai,4 B/R,4-bedroom apartments,4-bedroom,7014,ok,3283388.0,1771.61,2152.78,205000.0,21805,4.94,
+Dubai,5 B/R,5-bedroom apartments,5-bedroom,1978,ok,4555000.0,1779.03,2533.82,280500.0,7575,4.75,

@@ -1,0 +1,32 @@
+{
+  "source_repo": "https://github.com/datadubai/dubai-real-estate-dld",
+  "source_commit": "ab400023b7f700f1a1a4ad13c1c3046706c77d6c",
+  "data_through": "2026-12-04",
+  "marts": {
+    "segment_yield_mart": {
+      "file": "segment_yield_mart.parquet",
+      "rows": 408
+    },
+    "community_mart": {
+      "file": "community_mart.parquet",
+      "rows": 108
+    },
+    "monthly_trend_mart": {
+      "file": "monthly_trend_mart.parquet",
+      "rows": 5454
+    },
+    "project_pipeline_mart": {
+      "file": "project_pipeline_mart.parquet",
+      "rows": 111
+    },
+    "market_bedroom_mart": {
+      "file": "market_bedroom_mart.parquet",
+      "rows": 6
+    },
+    "project_detail_mart": {
+      "file": "project_detail_mart.parquet",
+      "rows": 690
+    }
+  },
+  "headline_segments_with_yield": 198
+}

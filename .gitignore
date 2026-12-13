@@ -1,0 +1,13 @@
+# Raw row-level DLD/Ejari downloads stay local; only small aggregate
+# inputs and processed marts are committed.
+data/raw/*
+!data/raw/.gitkeep
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+.streamlit/secrets.toml
+.DS_Store
